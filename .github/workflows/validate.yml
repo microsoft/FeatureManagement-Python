@@ -28,7 +28,7 @@ jobs:
       run: |
         mypy featuremanagement
     - name: cspell-action
-      uses: streetsidesoftware/cspell-action@ce1816e4ce36532956ac6e983737392774b6e169 # v9.2.0
+      uses: streetsidesoftware/cspell-action@6775881c37fa4d293f36b318316d59d03c839b39 # v9.3.0
     - name: Test with pytest
       run: |
         python -m pip install ".[test]"
